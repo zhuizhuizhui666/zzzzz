@@ -19,6 +19,10 @@
     {
       "key": "信息流",
       "label": "信息流"
+    },
+    {
+      "key": "电商信息流",
+      "label": "电商信息流"
     }
   ],
   "items": [
@@ -411,6 +415,81 @@
       "portrait": true,
       "duration": 12,
       "mtime": 1793779650465.681
+    },
+    {
+      "id": "电商信息流-1",
+      "cat": "电商信息流",
+      "catLabel": "电商信息流",
+      "title": "YOOQ水乳·持妆一整天",
+      "file": "01_YOOQ水乳·持妆一整天.mp4",
+      "src": "videos/%E7%94%B5%E5%95%86%E4%BF%A1%E6%81%AF%E6%B5%81/01_YOOQ%E6%B0%B4%E4%B9%B3%C2%B7%E6%8C%81%E5%A6%86%E4%B8%80%E6%95%B4%E5%A4%A9.mp4",
+      "poster": "videos/%E7%94%B5%E5%95%86%E4%BF%A1%E6%81%AF%E6%B5%81/_thumbs/01_YOOQ%E6%B0%B4%E4%B9%B3%C2%B7%E6%8C%81%E5%A6%86%E4%B8%80%E6%95%B4%E5%A4%A9.jpg",
+      "sizeMB": 5.3,
+      "width": 720,
+      "height": 1280,
+      "portrait": true,
+      "duration": 35,
+      "mtime": 1796221722500.71
+    },
+    {
+      "id": "电商信息流-2",
+      "cat": "电商信息流",
+      "catLabel": "电商信息流",
+      "title": "仁和面膜·秋冬干皮",
+      "file": "02_仁和面膜·秋冬干皮.mp4",
+      "src": "videos/%E7%94%B5%E5%95%86%E4%BF%A1%E6%81%AF%E6%B5%81/02_%E4%BB%81%E5%92%8C%E9%9D%A2%E8%86%9C%C2%B7%E7%A7%8B%E5%86%AC%E5%B9%B2%E7%9A%AE.mp4",
+      "poster": "videos/%E7%94%B5%E5%95%86%E4%BF%A1%E6%81%AF%E6%B5%81/_thumbs/02_%E4%BB%81%E5%92%8C%E9%9D%A2%E8%86%9C%C2%B7%E7%A7%8B%E5%86%AC%E5%B9%B2%E7%9A%AE.jpg",
+      "sizeMB": 5.2,
+      "width": 720,
+      "height": 1280,
+      "portrait": true,
+      "duration": 29,
+      "mtime": 1796221731320.7993
+    },
+    {
+      "id": "电商信息流-3",
+      "cat": "电商信息流",
+      "catLabel": "电商信息流",
+      "title": "黄芪抗皱霜·显年轻",
+      "file": "03_黄芪抗皱霜·显年轻.mp4",
+      "src": "videos/%E7%94%B5%E5%95%86%E4%BF%A1%E6%81%AF%E6%B5%81/03_%E9%BB%84%E8%8A%AA%E6%8A%97%E7%9A%B1%E9%9C%9C%C2%B7%E6%98%BE%E5%B9%B4%E8%BD%BB.mp4",
+      "poster": "videos/%E7%94%B5%E5%95%86%E4%BF%A1%E6%81%AF%E6%B5%81/_thumbs/03_%E9%BB%84%E8%8A%AA%E6%8A%97%E7%9A%B1%E9%9C%9C%C2%B7%E6%98%BE%E5%B9%B4%E8%BD%BB.jpg",
+      "sizeMB": 4.9,
+      "width": 720,
+      "height": 1280,
+      "portrait": true,
+      "duration": 32,
+      "mtime": 1796221740320.9238
+    },
+    {
+      "id": "电商信息流-4",
+      "cat": "电商信息流",
+      "catLabel": "电商信息流",
+      "title": "白薇睡眠面膜·显年轻",
+      "file": "04_白薇睡眠面膜·显年轻.mp4",
+      "src": "videos/%E7%94%B5%E5%95%86%E4%BF%A1%E6%81%AF%E6%B5%81/04_%E7%99%BD%E8%96%87%E7%9D%A1%E7%9C%A0%E9%9D%A2%E8%86%9C%C2%B7%E6%98%BE%E5%B9%B4%E8%BD%BB.mp4",
+      "poster": "videos/%E7%94%B5%E5%95%86%E4%BF%A1%E6%81%AF%E6%B5%81/_thumbs/04_%E7%99%BD%E8%96%87%E7%9D%A1%E7%9C%A0%E9%9D%A2%E8%86%9C%C2%B7%E6%98%BE%E5%B9%B4%E8%BD%BB.jpg",
+      "sizeMB": 5.8,
+      "width": 720,
+      "height": 1280,
+      "portrait": true,
+      "duration": 33,
+      "mtime": 1796221750080.5212
+    },
+    {
+      "id": "电商信息流-5",
+      "cat": "电商信息流",
+      "catLabel": "电商信息流",
+      "title": "后气垫·白嫩透亮",
+      "file": "05_后气垫·白嫩透亮.mp4",
+      "src": "videos/%E7%94%B5%E5%95%86%E4%BF%A1%E6%81%AF%E6%B5%81/05_%E5%90%8E%E6%B0%94%E5%9E%AB%C2%B7%E7%99%BD%E5%AB%A9%E9%80%8F%E4%BA%AE.mp4",
+      "poster": "videos/%E7%94%B5%E5%95%86%E4%BF%A1%E6%81%AF%E6%B5%81/_thumbs/05_%E5%90%8E%E6%B0%94%E5%9E%AB%C2%B7%E7%99%BD%E5%AB%A9%E9%80%8F%E4%BA%AE.jpg",
+      "sizeMB": 4.9,
+      "width": 720,
+      "height": 1280,
+      "portrait": true,
+      "duration": 31,
+      "mtime": 1796221758975.3318
     }
   ]
 }
